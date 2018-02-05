@@ -2,7 +2,7 @@
 
 | Type   	| Brand   	| Model    	| Android 	| Kernel           	| Dongle 	| Cable 	|
 |--------	|---------	|----------	|---------	|------------------	|--------	|-------	|
-| Tablet 	| Samsung 	| SM-T530  	| 5.0.2   	| 3.4.0.10239154   	| YES    	| NO    	|
+| Tablet 	| Samsung 	| SM-T530  	| 5.0.2   	| 3.4.0-10239154   	| YES    	| NO    	|
 | Phone  	| Samsung 	| SM-A510F 	| 7.0     	| 3.10.61-12236002 	| YES    	| YES   	|
 | Tablet       	| Samsung       | SM-T713     	| 7.0        	|                  	| YES       	| YES      	|
 | Tablet       	| Samsung      	| GT-5110      	| 4.2.2        	|                  	| YES       	| ?      	|
