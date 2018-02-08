@@ -7,6 +7,7 @@
 | Tablet       	| Samsung       | SM-T713     	| 7.0        	|                       | YES       	| YES      	|
 | Tablet       	| Samsung      	| GT-5110      	| 4.2.2        	| 3.0.31-2507339        | YES       	| NO (high PO) 	|
 | Tablet       	| Samsung    	| SM-T800      	| 6.0.1        	|                  	| NO       	| NO      	|
+| Tablet       	| Samsung    	| SM-T580      	| 7.0        	| 3.18.14-12479655   	| NO       	| YES      	|
 
 
 
