@@ -10,6 +10,7 @@
 | Tablet       	| Samsung    	| SM-T580      	| 7.0        	| 3.18.14-12479655   	| NO       	| YES      	|
 | Tablet       	| Samsung    	| SM-T560      	| 4.4.4     	| 3.10.17-1157403   	| YES      	| YES      	|
 | Tablet       	| Lenovo  	| TB-X103F     	| 6.0.1    	| 3.10.49  	        | YES      	| YES      	|
+| Phone  	| Samsung S7	| SM-G935F	| 7.0     	| 3.18.14-12365438 	| NO    	| YES   	|
 
 
 
