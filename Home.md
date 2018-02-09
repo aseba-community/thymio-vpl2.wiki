@@ -2,16 +2,18 @@
 
 | Type   	| Brand   	| Model    	| Android 	| Kernel           	| Dongle 	| Cable 	|
 |--------	|---------	|----------	|---------	|------------------	|--------	|-------	|
-| Tablet 	| Samsung 	| SM-T530  	| 5.0.2   	| 3.4.0-10239154   	| YES    	| NO    	|
+| Tablet 	| Samsung 	| SM-T530  	| 5.0.2   	| 3.4.0-10239154   	| YES    	| NO   [3] 	|
 | Phone  	| Samsung 	| SM-A510F 	| 7.0     	| 3.10.61-12236002 	| YES    	| YES   	|
 | Tablet       	| Samsung       | SM-T713     	| 7.0        	|                       | YES       	| YES      	|
-| Tablet       	| Samsung      	| GT-5110      	| 4.2.2        	| 3.0.31-2507339        | YES       	| NO (high PO) 	|
+| Tablet       	| Samsung      	| GT-5110      	| 4.2.2        	| 3.0.31-2507339        | YES       	| NO   [2] 	|
 | Tablet       	| Samsung    	| SM-T800      	| 6.0.1        	| 3.4.39-8965996       	| NO       	| NO      	|
-| Tablet       	| Samsung    	| SM-T580      	| 7.0        	| 3.18.14-12479655   	| NO       	| YES      	|
+| Tablet       	| Samsung    	| SM-T580      	| 7.0        	| 3.18.14-12479655   	| NO     [1]   	| YES      	|
 | Tablet       	| Samsung    	| SM-T560      	| 4.4.4     	| 3.10.17-1157403   	| YES      	| YES      	|
 | Tablet       	| Lenovo  	| TB-X103F     	| 6.0.1    	| 3.10.49  	        | YES      	| YES      	|
-| Phone  	| Samsung S7	| SM-G935F	| 7.0     	| 3.18.14-12365438 	| NO    	| YES   	|
+| Phone  	| Samsung S7	| SM-G935F	| 7.0     	| 3.18.14-12365438 	| NO     [1]	| YES   	|
 
+[1] with this device the dongle is recognized, the robot began to transfert the description, but than it seems that the dongle reset
 
+[2] the tablet see Thymio as an High Power USB and cut the power that make the robot unconnected
 
-You found a table generator here https://www.tablesgenerator.com/markdown_tables
+[3] No special warning but it is like [2]
