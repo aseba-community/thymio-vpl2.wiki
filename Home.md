@@ -8,12 +8,12 @@
 | Tablet       	| Samsung      	| GT-5110      	| 4.2.2        	| 3.0.31-2507339        | YES       	| NO   [2] 	|
 | Tablet       	| Samsung    	| SM-T800      	| 6.0.1        	| 3.4.39-8965996       	| NO       	| NO      	|
 | Tablet       	| Samsung    	| SM-T580      	| 7.0        	| 3.18.14-12479655   	| NO     [1]   	| YES      	|
-| Tablet.       | Samsung       | SM-T580       | 6.0.1         | 3.18.14-87610555      | NO     [1]    |          YES             |
+| Tablet.       | Samsung       | SM-T580       | 6.0.1         | 3.18.14-87610555      | NO     [1]    | YES           |
 | Tablet       	| Samsung    	| SM-T560      	| 4.4.4     	| 3.10.17-1157403   	| YES      	| YES      	|
 | Tablet       	| Lenovo  	| TB-X103F     	| 6.0.1    	| 3.10.49  	        | YES      	| YES      	|
 | Phone  	| Samsung S7	| SM-G935F	| 7.0     	| 3.18.14-12365438 	| NO     [1]	| YES   	|
-| Phone | HTC | HTC One_M8 | 6.0 | 3.4.0-perf-g708019f | NO [1] | YES |
-| Phone  	| Samsung A5 2017| SM-A520F	| 7.0     	| 3.18.14-1237612 	| NO     [1]	| YES   	|
+| Phone  	| HTC  	 	| HTC One_M8  	| 6.0  	 	| 3.4.0-perf-g708019f  	| NO [1]  	| YES  	 	|
+| Phone  	| Samsung A5 2017| SM-A520F (USB-C)| 7.0     	| 3.18.14-1237612 	| NO     [1]	| YES   	|
 
 [1] with this device the dongle is recognized, the robot began to transfert the description, but than it seems that the dongle reset
 
