@@ -6,7 +6,10 @@
 | Phone  	| Samsung 	| SM-A510F 	| 7.0     	| 3.10.61-12236002 	| YES    	| YES   	|
 | Tablet       	| Samsung       | SM-T713     	| 7.0        	| 3.10.84-12212928      | YES       	| ?     	|
 | Tablet       	| Samsung      	| GT-5110      	| 4.2.2        	| 3.0.31-2507339        | YES       	| NO   [2] 	|
-| Tablet       	| Samsung    	| SM-T800      	| 6.0.1        	| 3.4.39-8965996       	| NO       	| NO      	|
+| Tablet       	| Samsung    	| SM-T800      	| 6.0.1        	| 3.4.39-8965996       	| NO       	| NO      	
+|
+| Tablet       	| Samsung    	| SM-T800      	| 6.0.1        	| 3.4.39-8965996       	| NO       	| YES  [4] 
+|
 | Tablet       	| Samsung    	| SM-T580      	| 7.0        	| 3.18.14-12479655   	| NO     [1]   	| YES      	|
 | Tablet.       | Samsung       | SM-T580       | 6.0.1         | 3.18.14-87610555      | NO     [1]    | YES           |
 | Tablet       	| Samsung    	| SM-T560      	| 4.4.4     	| 3.10.17-1157403   	| YES      	| YES      	|
@@ -20,3 +23,5 @@
 [2] the tablet see Thymio as an High Power USB and cut the power that make the robot unconnected
 
 [3] No special warning but it is like [2]
+
+[4] Kernel & Android-Version seems to be the same as the one above. But here, the Cable-Option works (Dongle doesn't)
