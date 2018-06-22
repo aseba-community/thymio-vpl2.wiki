@@ -14,6 +14,7 @@
 | Tablet       	| Lenovo  	| TB-X103F     	| 6.0.1    	| 3.10.49  	        | YES      	| YES      	|
 | Phone  	| Samsung S7	| SM-G935F	| 7.0     	| 3.18.14-12365438 	| NO     [1]	| YES   	|
 | Phone  	| HTC  	 	| HTC One_M8  	| 6.0  	 	| 3.4.0-perf-g708019f  	| NO [1]  	| YES  	 	|
+| Phone  	| LG  	 	| Nexus 5  	| 6.0.1	 	| 3.4.0-gcf10b7e  	| NO [5]  	| NO [5] 	|
 | Phone  	| Samsung A5 2017| SM-A520F (USB-C)| 7.0     	| 3.18.14-1237612 	| NO     [1]	| YES   	|
 
 [1] with this device the dongle is recognized, the robot began to transfert the description, but than it seems that the dongle reset
@@ -23,3 +24,5 @@
 [3] No special warning but it is like [2]
 
 [4] Kernel & Android-Version seems to be the same as the one above. But here, the Cable-Option works (Dongle doesn't)
+
+[5] Popups a message to get access to USB device every second, approving change todefault setting does not help. Finally it stops responding.
